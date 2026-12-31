@@ -1,0 +1,6 @@
+{
+  "name": "DomHouse Database Card",
+  "filename": "domhouse-database-card.js",
+  "render_readme": true,
+  "homeassistant": "2025.1.0"
+}
